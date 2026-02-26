@@ -1,0 +1,262 @@
+[
+    {
+        "port": 135,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 1428,
+        "process": "svchost.exe",
+        "service": "epmap",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 135,
+        "protocol": "TCP",
+        "address": "::",
+        "pid": 1428,
+        "process": "svchost.exe",
+        "service": "epmap",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 139,
+        "protocol": "TCP",
+        "address": "192.168.56.1",
+        "pid": 4,
+        "process": "System",
+        "service": "netbios-ssn",
+        "risk": "Unknown",
+        "high_interest": true
+    },
+    {
+        "port": 445,
+        "protocol": "TCP",
+        "address": "::",
+        "pid": 4,
+        "process": "System",
+        "service": "microsoft-ds",
+        "risk": "Exposed",
+        "high_interest": true
+    },
+    {
+        "port": 445,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 4,
+        "process": "System",
+        "service": "microsoft-ds",
+        "risk": "Exposed",
+        "high_interest": true
+    },
+    {
+        "port": 4253,
+        "protocol": "TCP",
+        "address": "127.0.0.1",
+        "pid": 19316,
+        "process": "Code.exe",
+        "service": "Unknown",
+        "risk": "Local-only",
+        "high_interest": false
+    },
+    {
+        "port": 5040,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 1512,
+        "process": "svchost.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 7679,
+        "protocol": "TCP",
+        "address": "::1",
+        "pid": 17664,
+        "process": "GoogleDriveFS.exe",
+        "service": "Unknown",
+        "risk": "Local-only",
+        "high_interest": false
+    },
+    {
+        "port": 10724,
+        "protocol": "TCP",
+        "address": "127.0.0.1",
+        "pid": 18164,
+        "process": "steam.exe",
+        "service": "Unknown",
+        "risk": "Local-only",
+        "high_interest": false
+    },
+    {
+        "port": 10725,
+        "protocol": "TCP",
+        "address": "127.0.0.1",
+        "pid": 18164,
+        "process": "steam.exe",
+        "service": "Unknown",
+        "risk": "Local-only",
+        "high_interest": false
+    },
+    {
+        "port": 10756,
+        "protocol": "TCP",
+        "address": "127.0.0.1",
+        "pid": 5304,
+        "process": "Grammarly.WebUI.exe",
+        "service": "Unknown",
+        "risk": "Local-only",
+        "high_interest": false
+    },
+    {
+        "port": 27036,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 18164,
+        "process": "steam.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 27060,
+        "protocol": "TCP",
+        "address": "127.0.0.1",
+        "pid": 18164,
+        "process": "steam.exe",
+        "service": "Unknown",
+        "risk": "Local-only",
+        "high_interest": false
+    },
+    {
+        "port": 49664,
+        "protocol": "TCP",
+        "address": "::",
+        "pid": 1124,
+        "process": "lsass.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49664,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 1124,
+        "process": "lsass.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49665,
+        "protocol": "TCP",
+        "address": "::",
+        "pid": 540,
+        "process": "wininit.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49665,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 540,
+        "process": "wininit.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49666,
+        "protocol": "TCP",
+        "address": "::",
+        "pid": 1992,
+        "process": "svchost.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49666,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 1992,
+        "process": "svchost.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49667,
+        "protocol": "TCP",
+        "address": "::",
+        "pid": 3196,
+        "process": "svchost.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49667,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 3196,
+        "process": "svchost.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49668,
+        "protocol": "TCP",
+        "address": "::",
+        "pid": 3964,
+        "process": "spoolsv.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49668,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 3964,
+        "process": "spoolsv.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49669,
+        "protocol": "TCP",
+        "address": "::1",
+        "pid": 4540,
+        "process": "jhi_service.exe",
+        "service": "Unknown",
+        "risk": "Local-only",
+        "high_interest": false
+    },
+    {
+        "port": 49670,
+        "protocol": "TCP",
+        "address": "::",
+        "pid": 1072,
+        "process": "services.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    },
+    {
+        "port": 49670,
+        "protocol": "TCP",
+        "address": "0.0.0.0",
+        "pid": 1072,
+        "process": "services.exe",
+        "service": "Unknown",
+        "risk": "Exposed",
+        "high_interest": false
+    }
+]
